@@ -5,15 +5,15 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 body{
-    margin: auto;
-    padding: auto;
+    margin: 0;
+    padding: 0;
 }
 
 .Grids{
     width: 100%;
-    height: auto;
-    padding: 10px;
-    margin: auto;
+    height: 100%;
+    padding: 0 auto;
+    margin: 0 auto;
     justify-content: center;
     background-attachment: fixed;
     justify-content: space-between;
@@ -21,6 +21,7 @@ body{
     background-position: center;
     position: relative;
     padding: 10px 5px;
+    text-align: center;
     background: linear-gradient(rgba(80, 67, 67, 0.7), rgba(71, 69, 192, 0.7)), url(image/bg-color.jpg) repeat;
 }
 
@@ -32,8 +33,7 @@ h1{
 }
 nav{
     display: grid;
-    grid-template-columns: repeat(3,1fr);
-    /*grid-template-columns:repeat(auto-fit,minmax(250px, 1fr)) ;*/
+    grid-template-columns:repeat(auto-fit,minmax(250px, 1fr)) ;
     margin: 10px;
 }
 
@@ -65,17 +65,36 @@ span{
 }
 
 
-@media(max-width:300px){
+@media(max-width:550px){
     nav{
         display: grid;
         grid-template-columns: repeat(1,2fr);
-        margin: 10px; 
+        margin: 10px;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    nav .picture p{
+        width: 300px;
+        height: 260px;
+        background-color: rgb(43, 54, 22);
+        border-radius: 20px;
+        text-align: center;
+        justify-content: center;
+        margin: 5px;
+    }
+    nav .picture img{
+        width: auto;
+        height: 220px;
+        border-radius: 50%;
+        padding:20px;
+        padding-top: 5px;
     }
 }
-@media(max-width:640px){
+/*@media(min-width:1024px){
     nav{
         display: grid;
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns:repeat(auto-fit,minmax(300px, 2fr)) ;
         margin: 10px; 
     }
     nav .picture p{
@@ -95,10 +114,10 @@ span{
         border-radius: 50%;
         padding:20px;
     }
-}
+}*/
 
 
-@media(min-width:1280px){
+@media(min-width:1024px){
     nav{
         display: grid;
         grid-template-columns:repeat(auto-fit,minmax(300px, 2fr)) ;
